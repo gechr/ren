@@ -42,8 +42,8 @@ fmt:
 	@$(CARGO) fmt --all
 
 .PHONY: help
-help:
-	@vhs assets/help.tape
+help: build
+	@reel run assets/help.tape -o assets/help.png
 
 .PHONY: install
 install:
